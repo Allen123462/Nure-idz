@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Динозаври</title>
+    <link rel="stylesheet" href="./styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 4px;
+        }
+
+        .grid-board {
+            display: grid;
+            grid-template-columns: repeat(240, 20px);
+            /* 10 колонок по 40px */
+            grid-template-rows: repeat(240, 20px);
+            /* 10 рядків по 40px */
+        }
+
+        .grid-cell {
+            background-color: #e0e0e0;
+        }
+
+        #startButton {
+            margin: 10px;
+            padding: 10px 20px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+    </style>
+    <script src="./main.js" defer></script>
+</head>
+
+<body>
+    <h1 id="generation1">Покоління 1</h1>
+    <h2 id="generation2">Живих: 2, мертвих: 2</h2>
+    <button id="startButton">Старт</button>
+    <div class="grid-board">
+
+    </div>
+</body>
+
+</html>
