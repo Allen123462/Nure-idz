@@ -61,15 +61,12 @@ function drawCar(x, y, carImg) {
 function drawRoad(dt) {
     dashOffset = (dashOffset + speed * dt) % patternLength;
 
-    // 1. Узбіччя / трава
     ctx.fillStyle = "#243b2a";
     ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-    // 2. Полотно дороги
     ctx.fillStyle = "#2b2f38";
     ctx.fillRect(roadX, 0, roadWidth, canvas.height);
 
-    // 3. Суцільні крайові лінії
     ctx.strokeStyle = "#e6edf3";
     ctx.lineWidth = 4;
 
@@ -80,7 +77,6 @@ function drawRoad(dt) {
     ctx.lineTo(roadX + roadWidth - 6, canvas.height);
     ctx.stroke();
 
-    // 4. Пунктирні лінії між 3 смугами (2 розділювачі)
     ctx.strokeStyle = "#f2cc60";
     ctx.lineWidth = 3;
     ctx.setLineDash([dashLength, gapLength]);
