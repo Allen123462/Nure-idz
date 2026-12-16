@@ -1,6 +1,6 @@
 const gridBoard = document.querySelector('.grid-board');
 const size = 240;
-const targetFPS = 1 / 60 * 1000;
+const targetFPS = 1 / 240 * 1000;
 const startButton = document.getElementById('startButton');
 let currentGeneration = [];
 let NextGeneration = [];
@@ -9,6 +9,7 @@ let generationCount = 1;
 let generation1 = document.getElementById('generation1');
 let generation2 = document.getElementById('generation2');
 let simulationPaused = true;
+
 for (let row = 0; row < size; row++) {
   currentGeneration[row] = [];
   NextGeneration[row] = [];
