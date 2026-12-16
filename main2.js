@@ -108,6 +108,7 @@ function loop(now) {
             npcCars = [];
             carX = roadX + roadWidth / 2;
             lastTime = performance.now();
+            distanceTraveled = 0;
         }
     });
     distanceTraveled += speed * dt;
